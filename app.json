@@ -1,0 +1,68 @@
+{
+  "slug": "umh3647",
+  "name": "umh3647",
+  "tagline": "Farmacología clínica (UMH 3647)",
+  "description": "Seis laboratorios interactivos y un simulacro de examen: perfusiones de vasoactivos, shock séptico, ensayos clínicos, farmacovigilancia, farmacocinética y coste-efectividad. Máster en Medicina de Urgencias-Emergencias de la UMH.",
+  "eyebrow": "UMH 3647 · Máster Universitario en Medicina de Urgencias-Emergencias",
+  "h1": "La dosis justa, *a tiempo*",
+  "lede": "Seis laboratorios y un simulacro de examen.",
+  "logo_icon": "flask",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "labs.js",
+    "nucleo.js",
+    "retos.js",
+    "app.js"
+  ],
+  "i18n": {
+    "en": {
+      "title": "umh3647 · Clinical pharmacology"
+    },
+    "pt": {
+      "title": "umh3647 · Farmacologia clínica"
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "orcid": "0000-0002-5519-4573",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Pedro Zapater Hernández",
+      "orcid": "0000-0001-7927-858X",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Cecilia Magdalena Egoavil Rojas",
+      "orcid": "0000-0003-0166-4901",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Ana Carolina Londoño Ramírez",
+      "orcid": "0000-0002-3702-3789",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Isidro Aguado Sempere",
+      "orcid": "0000-0003-4625-122X",
+      "affiliation": "Universidad Miguel Hernández de Elche (profesorado externo)"
+    }
+  ]
+}
